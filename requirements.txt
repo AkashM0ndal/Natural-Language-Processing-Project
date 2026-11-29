@@ -4,11 +4,14 @@ pandas
 matplotlib
 seaborn
 
-
-
+# Dataset
 datasets
 
 
+# DEEP LEARNING
+tensorflow
+torch
+keras
 
 
 
