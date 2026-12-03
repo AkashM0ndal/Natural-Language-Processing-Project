@@ -13,6 +13,9 @@ tensorflow
 torch
 keras
 
+# MACHINE LEARNING
+scikit-learn 
+
 
 
 
