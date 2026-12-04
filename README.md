@@ -1,11 +1,5 @@
 # ✨ Sentiment Studio — Deep Learning Emotion Classifier
 
-\<p align="center">   \<strong>Understand the emotions hidden behind words.\</strong>   \<br>   A full-stack NLP application powered by a Bidirectional GRU (BiGRU) neural network, FastAPI, and an interactive web interface. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11-blue?logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/TensorFlow-2.16.2-orange?logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-2.16.2-orange?logo=tensorflow\&logoColor=white)" alt="TensorFlow">   \<img src="[https://img.shields.io/badge/Keras-3.3.3-red?logo=keras&logoColor=white](https://img.shields.io/badge/Keras-3.3.3-red?logo=keras\&logoColor=white)" alt="Keras">   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi\&logoColor=white)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Deployment-Render-5865F2?logo=render&logoColor=white](https://img.shields.io/badge/Deployment-Render-5865F2?logo=render\&logoColor=white)" alt="Render"> \</p>
-
----
-
 ## 🚀 Overview
 
 **Sentiment Studio** is a deep learning-based Natural Language Processing (NLP) application that identifies the emotional context of textual input.
