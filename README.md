@@ -1,5 +1,8 @@
 # ✨ Sentiment Studio — Deep Learning Emotion Classifier
 
+
+- **Live Link:**  https://natural-language-processing-project-2.onrender.com/
+
 ## 🚀 Overview
 
 **Sentiment Studio** is a deep learning-based Natural Language Processing (NLP) application that identifies the emotional context of textual input.
