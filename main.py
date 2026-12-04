@@ -7,6 +7,7 @@ os.environ["GLOG_minloglevel"] = "3"
 import pickle
 import re
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 import numpy as np
 from fastapi import FastAPI, HTTPException
@@ -22,8 +23,9 @@ from tensorflow.keras.preprocessing.text import Tokenizer
 """
 1. Constants
 """
-MODEL_PATH = r"Artifacts\BiGRU_Model.keras"
-TOKENIZER_PATH = r"Artifacts\tokenizer.pkl"
+MODEL_PATH = Path("Artifacts") / "BiGRU_Model.keras"
+# MODEL_PATH = "Artifacts/BiGRU_Model.keras"
+TOKENIZER_PATH = "Artifacts/tokenizer.pkl"
 MAX_SEQUENCE_LENGTH = 50
 
 EMOTION_LABELS = ['sadness', 'joy', 'love', 'anger', 'fear', 'surprised']
