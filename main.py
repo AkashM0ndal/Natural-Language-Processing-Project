@@ -99,7 +99,9 @@ async def lifespan(app: FastAPI):
 """
 5. FastAPI App, Middleware & Static Files
 """
-app = FastAPI(lifespan=lifespan)
+app = FastAPI(lifespan=lifespan, telemetry= False)
+
+
 
 app.add_middleware(
     CORSMiddleware,
