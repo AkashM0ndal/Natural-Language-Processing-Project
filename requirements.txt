@@ -18,7 +18,12 @@ scikit-learn
 
 
 
+# API
+fastapi
 
+
+# cmd
+uvicorn
 
 
 
