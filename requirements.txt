@@ -8,22 +8,22 @@ seaborn
 datasets
 
 
-# DEEP LEARNING
+# Core & Inference
 tensorflow
-torch
 keras
 
-# MACHINE LEARNING
-scikit-learn 
-
-
-
 # API
-fastapi
-
-
-# cmd
+fastapi<0.142.0
 uvicorn
+
+
+# DEEP LEARNING
+torch
+
+
+# MACHINE LEARNING
+scikit-learn
+
 
 
 
